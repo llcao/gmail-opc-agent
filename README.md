@@ -12,6 +12,8 @@ Just your personal **Gmail**, a **coding agent** (Antigravity, Claude Code, Curs
 - **You stay 100% in control** — the agent prepares replies in **Gmail Drafts** and queues refunds locally; it **never** sends an email or moves money without you.
 - **Easy to use** — ask in plain language, review the drafts in Gmail, and click Send.
 
+![gmail-opc-agent 30-Second Demo](docs/images/demo.gif)
+
 ---
 
 ## Why Gmail + a Coding Agent?
