@@ -1,3 +1,5 @@
+English | [繁體中文（香港）](README.zh-HK.md)
+
 # gmail-opc-agent
 
 **Run your One-Person Company (OPC) CRM + Customer Service directly on your own Gmail — at $0/month.**
@@ -8,9 +10,17 @@ Just your personal **Gmail**, a **coding agent** (Antigravity, Claude Code, Curs
 - **Zero SaaS cost ($0)** — runs locally on your Mac/PC using your free personal Gmail account.
 - **CRM + Customer Service in one place** — remembers every customer, their past orders, VIP status, alternate work/personal emails, and your private notes.
 - **You stay 100% in control** — the agent prepares replies in **Gmail Drafts** and queues refunds locally; it **never** sends an email or moves money without you.
-- **Easy to use** — just ask in plain English (or Chinese), review the drafts in Gmail, and click Send.
+- **Easy to use** — ask in plain language, review the drafts in Gmail, and click Send.
 
-![One Core Engine, Four Swappable OPC Business Packs](docs/images/one_core_four_packs.jpg)
+---
+
+## Why Gmail + a Coding Agent?
+
+Most customer service tools force you to pay for yet another inbox and copy customer context across platforms. `gmail-opc-agent` is built directly on **Gmail** because:
+
+- **Gmail's API is remarkably powerful (and free)** — Google provides structured access to search queries, full conversation threads, labels, and native **Gmail Drafts** on your existing personal account at $0 cost.
+- **Coding Agent + Gmail API is extraordinarily powerful** — on its own, Gmail is just an inbox. Pair the Gmail API with a modern coding agent (Antigravity, Claude Code, ChatGPT, or Cursor), and plain-language instructions immediately turn into real workflows: reading threads, looking up your local CRM, checking refund/reschedule policies, running local scripts, and saving ready-to-send replies straight into your Gmail Drafts.
+- **Zero lock-in, full control** — you keep using the Gmail interface you already know, all customer records stay in a local database on your own computer, and nothing is ever sent until you review and click Send.
 
 ---
 
@@ -63,7 +73,7 @@ Your coding agent will automatically:
 5. Run your first morning check and open `dashboard/index.html`.
 
 ### Daily Use — Just Talk to Your Agent
-Once installed, run your customer service in plain English (or Chinese):
+Once installed, run your customer service in plain language:
 
 - *"Check my morning inbox and prepare today's customer drafts."*
 - *"Help me move this customer's booking date and preview the change first."*
@@ -108,7 +118,3 @@ open dashboard/index.html
 - **[SECURITY.md](SECURITY.md)** — Safety guardrails, draft-only Gmail guarantee, prompt-injection defense, and privacy model.
 - **[docs/adapt_your_business.md](docs/adapt_your_business.md)** — 10-minute guide to adapting CraftLab Online to SaaS, Consulting, or E-Commerce.
 - **[docs/gmail_oauth_setup.md](docs/gmail_oauth_setup.md)** — Step-by-step free personal Gmail OAuth setup.
-
-## License
-
-MIT License — see [LICENSE](LICENSE).
