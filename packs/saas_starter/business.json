@@ -1,0 +1,42 @@
+{
+  "pack_id": "saas_starter",
+  "domain_type": "indie_saas",
+  "business_name": "MetricPulse SaaS (Starter Pack)",
+  "dashboard_title": "MetricPulse Dashboard: CRM + Customer Service",
+  "owner_name": "Your Name",
+  "owner_email": "support@metricpulse.example",
+  "tagline": "Lightweight Analytics & Alerts for Indie Builders",
+  "currency": "USD",
+  "terminology": {
+    "customer": "subscriber",
+    "catalog_item": "subscription plan / onboarding slot",
+    "order": "subscription invoice",
+    "reschedule_action": "billing date or onboarding call change",
+    "reimbursement_action": "proration refund / credit"
+  },
+  "policies": {
+    "reschedule": {
+      "free_window_hours": 24,
+      "late_fee": 0.0,
+      "vip_waives_late_fee": true
+    },
+    "reimbursement": {
+      "auto_approve_max_amount": 79.0,
+      "serial_refund_window_days": 90,
+      "serial_refund_threshold": 2,
+      "vip_past_window_escalates": true
+    },
+    "lottery": {
+      "min_ltv": 49.0,
+      "exclude_recent_winner_months": 6,
+      "vip_weight": 2
+    }
+  },
+  "triage": {
+    "reschedule_keywords": ["change billing date", "move renewal", "reschedule onboarding", "switch plan", "pause subscription"],
+    "reimbursement_keywords": ["refund", "prorate", "proration", "overcharged", "double charged", "cancel and refund"],
+    "urgent_keywords": ["down", "outage", "cannot login", "sso broken", "urgent", "invoice"],
+    "deprioritize_senders": ["noreply@", "no-reply@", "newsletter@", "marketing@"]
+  },
+  "demo_reference_time": "2027-01-12T09:00:00+08:00"
+}

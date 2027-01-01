@@ -1,0 +1,9 @@
+Hi {customer_name},
+
+Thank you for writing in about booking {order_id}. Because the refund window closed on {refund_cutoff} after the session concluded, I'm unable to issue a cash reimbursement under our standard policy.
+
+That said, you retain permanent access to the session recording and repository materials, and I'd be glad to offer a 25% alumni credit toward any future workshop if you'd like to join again.
+
+Best regards,
+{owner_name}
+{business_name}

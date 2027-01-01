@@ -1,0 +1,73 @@
+{
+  "pack_id": "workshop",
+  "domain_type": "online_workshop",
+  "business_name": "CraftLab Online Workshops",
+  "dashboard_title": "CraftLab Online Dashboard: CRM + Customer Service",
+  "owner_name": "Alex Chen",
+  "owner_email": "hello@craftlab.example",
+  "tagline": "Hands-on AI & Agentic Engineering Cohorts for Solo Builders",
+  "currency": "USD",
+  "terminology": {
+    "customer": "participant",
+    "catalog_item": "workshop session",
+    "order": "booking",
+    "reschedule_action": "cohort date change",
+    "reimbursement_action": "refund / reimbursement"
+  },
+  "policies": {
+    "reschedule": {
+      "free_window_hours": 48,
+      "late_fee": 25.0,
+      "vip_waives_late_fee": true
+    },
+    "reimbursement": {
+      "auto_approve_max_amount": 100.0,
+      "serial_refund_window_days": 90,
+      "serial_refund_threshold": 2,
+      "vip_past_window_escalates": true
+    },
+    "lottery": {
+      "min_ltv": 80.0,
+      "exclude_recent_winner_months": 6,
+      "vip_weight": 2
+    }
+  },
+  "triage": {
+    "reschedule_keywords": [
+      "reschedule",
+      "change date",
+      "change the date",
+      "switch cohort",
+      "move my seat",
+      "move my booking",
+      "different session",
+      "transfer to"
+    ],
+    "reimbursement_keywords": [
+      "refund",
+      "reimburse",
+      "reimbursement",
+      "money back",
+      "cancel my booking",
+      "credit back",
+      "chargeback"
+    ],
+    "urgent_keywords": [
+      "urgent",
+      "tomorrow",
+      "asap",
+      "cannot access",
+      "broken link",
+      "invoice needed",
+      "deadline"
+    ],
+    "deprioritize_senders": [
+      "noreply@",
+      "no-reply@",
+      "newsletter@",
+      "marketing@",
+      "digest@"
+    ]
+  },
+  "demo_reference_time": "2027-01-12T09:00:00+08:00"
+}

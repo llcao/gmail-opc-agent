@@ -1,0 +1,11 @@
+Hi {customer_name},
+
+Thank you for reaching out regarding booking {order_id}. I have verified your request under our refund policy and staged a reimbursement of ${amount:.2f} {currency} (reference: {payout_id}).
+
+Once processed in our weekly payout batch (typically 2-3 business days), the funds will return to your original payment method.
+
+Hope to see you in a future cohort!
+
+Best regards,
+{owner_name}
+{business_name}

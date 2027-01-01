@@ -1,0 +1,11 @@
+Hi {customer_name},
+
+Congratulations! You were selected as Winner #{draw_rank} in our {campaign_name} ({campaign_id}).
+
+As a thank-you for being a valued {tier} participant ({order_count} booking(s) with us), you've won {prize_description}!
+
+Just reply to this email whenever you'd like to pick your preferred date and I'll reserve your seat right away.
+
+Warm regards,
+{owner_name}
+{business_name}

@@ -1,0 +1,12 @@
+Hi {customer_name},
+
+Thanks for reaching out about moving booking {order_id}. Unfortunately, "{target_title}" ({target_date}) is currently at full capacity.
+
+Here are the closest upcoming sessions with open seats:
+{alternatives_bullets}
+
+Reply with whichever session works best for you and I will transfer your seat right away.
+
+Best regards,
+{owner_name}
+{business_name}

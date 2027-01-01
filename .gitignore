@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Secrets & Live OAuth Credentials (NEVER commit)
+credentials.json
+token.json
+config.json
+.env
+
+# All local simulated/pseudo data, seeders, evals & demo outputs (NEVER upload to GitHub)
+simulated/
+
+# Live runtime state (generated locally when running in --mode live)
+data/
+dashboard/
+reports/
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/

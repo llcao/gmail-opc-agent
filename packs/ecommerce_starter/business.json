@@ -1,0 +1,42 @@
+{
+  "pack_id": "ecommerce_starter",
+  "domain_type": "boutique_ecommerce",
+  "business_name": "Kanso Roasters Co. (Starter Pack)",
+  "dashboard_title": "Kanso Roasters Dashboard: CRM + Customer Service",
+  "owner_name": "Your Name",
+  "owner_email": "care@kanso-roasters.example",
+  "tagline": "Small-Batch Specialty Goods & Direct-to-Consumer Store",
+  "currency": "USD",
+  "terminology": {
+    "customer": "buyer",
+    "catalog_item": "fulfillment window / product batch",
+    "order": "shipment order",
+    "reschedule_action": "delivery date change",
+    "reimbursement_action": "return / damaged-item refund"
+  },
+  "policies": {
+    "reschedule": {
+      "free_window_hours": 24,
+      "late_fee": 10.0,
+      "vip_waives_late_fee": true
+    },
+    "reimbursement": {
+      "auto_approve_max_amount": 80.0,
+      "serial_refund_window_days": 90,
+      "serial_refund_threshold": 2,
+      "vip_past_window_escalates": true
+    },
+    "lottery": {
+      "min_ltv": 60.0,
+      "exclude_recent_winner_months": 6,
+      "vip_weight": 2
+    }
+  },
+  "triage": {
+    "reschedule_keywords": ["change delivery", "delay shipment", "ship later", "delivery date", "hold my package"],
+    "reimbursement_keywords": ["refund", "damaged", "return", "reimburse", "missing item", "broken box"],
+    "urgent_keywords": ["wrong address", "lost package", "urgent", "gift deadline"],
+    "deprioritize_senders": ["noreply@", "no-reply@", "newsletter@", "marketing@"]
+  },
+  "demo_reference_time": "2027-01-12T09:00:00+08:00"
+}

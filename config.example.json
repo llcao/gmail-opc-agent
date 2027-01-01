@@ -1,0 +1,15 @@
+{
+  "mode": "demo",
+  "active_pack": "workshop",
+  "owner_name": "Alex Chen",
+  "owner_email": "hello@craftlab.example",
+  "timezone_offset": "+08:00",
+  "lookback_days": 7,
+  "max_threads": 100,
+  "preferences": {
+    "auto_create_drafts_for_clear_cases": true,
+    "never_auto_send": true,
+    "avoid_duplicate_drafts": true,
+    "require_two_step_confirm_for_writes": true
+  }
+}

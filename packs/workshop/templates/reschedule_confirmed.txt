@@ -1,0 +1,11 @@
+Hi {customer_name},
+
+Great news — we've moved your booking ({order_id}) from "{old_title}" ({old_date}) to "{new_title}" ({new_date}).
+
+{fee_line}
+
+Your workshop access link and prep checklist will arrive 24 hours before the new session. Let me know if you need anything else!
+
+Best regards,
+{owner_name}
+{business_name}

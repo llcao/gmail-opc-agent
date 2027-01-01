@@ -1,0 +1,42 @@
+{
+  "pack_id": "consulting_starter",
+  "domain_type": "solo_consulting",
+  "business_name": "Northstar AI Advisory (Starter Pack)",
+  "dashboard_title": "Northstar Advisory Dashboard: CRM + Client Service",
+  "owner_name": "Your Name",
+  "owner_email": "advisor@northstar-advisory.example",
+  "tagline": "Independent Technical Strategy & Architecture Advisory",
+  "currency": "USD",
+  "terminology": {
+    "customer": "client",
+    "catalog_item": "advisory slot / retainer block",
+    "order": "engagement booking",
+    "reschedule_action": "client session reschedule",
+    "reimbursement_action": "retainer refund or travel expense adjustment"
+  },
+  "policies": {
+    "reschedule": {
+      "free_window_hours": 48,
+      "late_fee": 75.0,
+      "vip_waives_late_fee": true
+    },
+    "reimbursement": {
+      "auto_approve_max_amount": 150.0,
+      "serial_refund_window_days": 180,
+      "serial_refund_threshold": 2,
+      "vip_past_window_escalates": true
+    },
+    "lottery": {
+      "min_ltv": 300.0,
+      "exclude_recent_winner_months": 12,
+      "vip_weight": 3
+    }
+  },
+  "triage": {
+    "reschedule_keywords": ["reschedule", "move our call", "change time", "postpone session", "new slot"],
+    "reimbursement_keywords": ["reimburse", "reimbursement", "retainer refund", "travel receipt", "invoice credit"],
+    "urgent_keywords": ["board meeting", "urgent", "contract", "sow", "nda", "tomorrow"],
+    "deprioritize_senders": ["noreply@", "no-reply@", "newsletter@", "marketing@"]
+  },
+  "demo_reference_time": "2027-01-12T09:00:00+08:00"
+}

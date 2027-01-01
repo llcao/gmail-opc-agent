@@ -1,0 +1,5 @@
+# Demo mode (--mode demo) requires ZERO third-party dependencies (Python 3.10+ stdlib only).
+# Install the packages below ONLY when switching to --mode live (real Gmail OAuth API):
+google-auth>=2.29.0
+google-auth-oauthlib>=1.2.0
+requests>=2.31.0
